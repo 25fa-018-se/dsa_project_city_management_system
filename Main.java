@@ -75,7 +75,7 @@ public class Main {
         String description = input.nextLine();
 
         System.out.print("Location: ");
-        String location = input.nextLine();
+        String location = input.nextLine().trim();
 
         System.out.print("Photo file path (or type None): ");
         String photoPath = input.nextLine();
